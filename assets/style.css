@@ -125,3 +125,6 @@ h3{font-size:17px;margin:24px 0 8px;color:var(--main-d)}
 .ai-cap{font-size:11px;color:var(--sub);margin:0;padding:4px 16px 0}
 .ft-end{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
 .ft-mark{width:80px;height:auto;flex:0 0 auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+.card-i{display:flex;align-items:center;gap:12px;min-height:80px;height:100%}
+.card-i b{flex:1;min-width:0;font-size:14.5px}
+.card-ic{width:56px;height:56px;flex:0 0 56px;display:block}
