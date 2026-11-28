@@ -1,0 +1,678 @@
+{
+ "season": 2027,
+ "races": [
+  {
+   "raceid": "19477",
+   "event": "62792",
+   "date": "2026-12-12",
+   "time": "12:15",
+   "tz": "Europe/Helsinki",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Ruka",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19478",
+   "event": "62792",
+   "date": "2026-12-12",
+   "time": "17:45",
+   "tz": "Europe/Helsinki",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Ruka",
+   "nation": "FIN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19491",
+   "event": "62803",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "tz": "America/Toronto",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Val St. Come",
+   "nation": "CAN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19492",
+   "event": "62803",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "tz": "America/Toronto",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Val St. Come",
+   "nation": "CAN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19598",
+   "event": "62803",
+   "date": "2027-01-16",
+   "time": "18:45",
+   "tz": "America/Toronto",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Val St. Come",
+   "nation": "CAN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19493",
+   "event": "62803",
+   "date": "2027-01-16",
+   "time": "18:45",
+   "tz": "America/Toronto",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Val St. Come",
+   "nation": "CAN",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19497",
+   "event": "62805",
+   "date": "2027-01-22",
+   "time": "11:15",
+   "tz": "America/New_York",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Waterville Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19498",
+   "event": "62805",
+   "date": "2027-01-22",
+   "time": "13:30",
+   "tz": "America/New_York",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Waterville Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19500",
+   "event": "62805",
+   "date": "2027-01-23",
+   "time": "13:30",
+   "tz": "America/New_York",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Waterville Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19499",
+   "event": "62805",
+   "date": "2027-01-23",
+   "time": "13:30",
+   "tz": "America/New_York",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Waterville Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19502",
+   "event": "62806",
+   "date": "2027-01-28",
+   "time": "19:30",
+   "tz": "America/Denver",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Deer Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19501",
+   "event": "62806",
+   "date": "2027-01-28",
+   "time": "19:30",
+   "tz": "America/Denver",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Deer Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19505",
+   "event": "62806",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "tz": "America/Denver",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Deer Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19504",
+   "event": "62806",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "tz": "America/Denver",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Deer Valley",
+   "nation": "USA",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19508",
+   "event": "62807",
+   "date": "2027-02-26",
+   "time": "14:00",
+   "tz": "Asia/Almaty",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": true,
+   "place": "Almaty",
+   "nation": "KAZ",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19507",
+   "event": "62807",
+   "date": "2027-02-26",
+   "time": "14:00",
+   "tz": "Asia/Almaty",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": true,
+   "place": "Almaty",
+   "nation": "KAZ",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19510",
+   "event": "62807",
+   "date": "2027-02-27",
+   "time": "13:00",
+   "tz": "Asia/Almaty",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": true,
+   "place": "Almaty",
+   "nation": "KAZ",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19509",
+   "event": "62807",
+   "date": "2027-02-27",
+   "time": "13:00",
+   "tz": "Asia/Almaty",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": true,
+   "place": "Almaty",
+   "nation": "KAZ",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19599",
+   "event": "62878",
+   "date": "2027-03-06",
+   "time": "10:30",
+   "tz": "Asia/Baku",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Shahdag",
+   "nation": "AZE",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19600",
+   "event": "62878",
+   "date": "2027-03-06",
+   "time": "14:30",
+   "tz": "Asia/Baku",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Shahdag",
+   "nation": "AZE",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19601",
+   "event": "62878",
+   "date": "2027-03-07",
+   "time": "11:00",
+   "tz": "Asia/Baku",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Shahdag",
+   "nation": "AZE",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19602",
+   "event": "62878",
+   "date": "2027-03-07",
+   "time": "14:00",
+   "tz": "Asia/Baku",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Shahdag",
+   "nation": "AZE",
+   "cat": "WC",
+   "result": null
+  },
+  {
+   "raceid": "19723",
+   "event": "63000",
+   "date": "2027-03-13",
+   "time": "14:00",
+   "tz": "Europe/Vienna",
+   "kind": "MO",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Montafon",
+   "nation": "AUT",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "19722",
+   "event": "63000",
+   "date": "2027-03-13",
+   "time": "14:00",
+   "tz": "Europe/Vienna",
+   "kind": "MO",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Montafon",
+   "nation": "AUT",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "19725",
+   "event": "63000",
+   "date": "2027-03-15",
+   "time": "13:30",
+   "tz": "Europe/Vienna",
+   "kind": "DM",
+   "gender": "M",
+   "results": false,
+   "cancelled": false,
+   "place": "Montafon",
+   "nation": "AUT",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "19724",
+   "event": "63000",
+   "date": "2027-03-15",
+   "time": "13:30",
+   "tz": "Europe/Vienna",
+   "kind": "DM",
+   "gender": "W",
+   "results": false,
+   "cancelled": false,
+   "place": "Montafon",
+   "nation": "AUT",
+   "cat": "WSC",
+   "result": null
+  },
+  {
+   "raceid": "19726",
+   "event": "63000",
+   "date": "2027-03-16",
+   "time": "",
+   "tz": "Europe/Vienna",
+   "kind": "DM",
+   "gender": "A",
+   "results": false,
+   "cancelled": false,
+   "place": "Montafon",
+   "nation": "AUT",
+   "cat": "WSC",
+   "result": null
+  }
+ ],
+ "standings": {
+  "M": {
+   "MO": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "DEGTYARYOV Alexey",
+      "nation": "KAZ",
+      "points": 100
+     },
+     {
+      "rank": 1,
+      "name": "TARHONSKYI Mykyta",
+      "nation": "UKR",
+      "points": 225
+     },
+     {
+      "rank": 2,
+      "name": "RUEGGEBERG Kai",
+      "nation": "GER",
+      "points": 80
+     },
+     {
+      "rank": 2,
+      "name": "WERNLI Lino",
+      "nation": "SUI",
+      "points": 210
+     },
+     {
+      "rank": 3,
+      "name": "SIMMONS Judah",
+      "nation": "USA",
+      "points": 60
+     },
+     {
+      "rank": 3,
+      "name": "LABER Andrin",
+      "nation": "SUI",
+      "points": 200
+     },
+     {
+      "rank": 4,
+      "name": "TRUJILLO MESSNER Remy Carlos",
+      "nation": "ESP",
+      "points": 50
+     },
+     {
+      "rank": 4,
+      "name": "KROUPA Simon",
+      "nation": "CZE",
+      "points": 160
+     },
+     {
+      "rank": 5,
+      "name": "BUCKLEY Deacon",
+      "nation": "USA",
+      "points": 45
+     },
+     {
+      "rank": 5,
+      "name": "ERB Neville",
+      "nation": "SUI",
+      "points": 150
+     },
+     {
+      "rank": 6,
+      "name": "KOROTKOV Daniil",
+      "nation": "KAZ",
+      "points": 40
+     },
+     {
+      "rank": 6,
+      "name": "SYNIUK Roman",
+      "nation": "UKR",
+      "points": 114
+     },
+     {
+      "rank": 7,
+      "name": "IBRAGIMOV Ilnar",
+      "nation": "KAZ",
+      "points": 36
+     },
+     {
+      "rank": 7,
+      "name": "GUT Moritz",
+      "nation": "SUI",
+      "points": 93
+     },
+     {
+      "rank": 8,
+      "name": "REGBER Benedikt",
+      "nation": "GER",
+      "points": 32
+     },
+     {
+      "rank": 8,
+      "name": "DRESSLER Jakub",
+      "nation": "CZE",
+      "points": 90
+     },
+     {
+      "rank": 9,
+      "name": "TRUJILLO MESSNER Oscar Manuel",
+      "nation": "ESP",
+      "points": 29
+     },
+     {
+      "rank": 9,
+      "name": "HUTMACHER Sven",
+      "nation": "SUI",
+      "points": 86
+     },
+     {
+      "rank": 10,
+      "name": "RUEGGEBERG Jake",
+      "nation": "GER",
+      "points": 26
+     },
+     {
+      "rank": 10,
+      "name": "HORHULA-KOVALENKO Vensan",
+      "nation": "UKR",
+      "points": 72
+     }
+    ],
+    "jpn": []
+   },
+   "DM": {
+    "top": [],
+    "jpn": []
+   },
+   "MODM": {
+    "top": [],
+    "jpn": []
+   }
+  },
+  "W": {
+   "MO": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "FEKLISTOVA Yuliya",
+      "nation": "KAZ",
+      "points": 100
+     },
+     {
+      "rank": 1,
+      "name": "BOIARSKA Yelyzaveta",
+      "nation": "UKR",
+      "points": 260
+     },
+     {
+      "rank": 2,
+      "name": "KOTTKE Joanna",
+      "nation": "GER",
+      "points": 80
+     },
+     {
+      "rank": 2,
+      "name": "MERKOVA Adela",
+      "nation": "CZE",
+      "points": 200
+     },
+     {
+      "rank": 3,
+      "name": "MOKINA Yuliya",
+      "nation": "KAZ",
+      "points": 60
+     },
+     {
+      "rank": 3,
+      "name": "LOZANO Hilaria",
+      "nation": "SUI",
+      "points": 175
+     },
+     {
+      "rank": 4,
+      "name": "MAYTIN Hilde",
+      "nation": "USA",
+      "points": 50
+     },
+     {
+      "rank": 4,
+      "name": "SHAIDA Zlata",
+      "nation": "UKR",
+      "points": 155
+     },
+     {
+      "rank": 5,
+      "name": "TIMPONE Francesca Elisabeth",
+      "nation": "ITA",
+      "points": 45
+     },
+     {
+      "rank": 5,
+      "name": "MERKOVA Vendula",
+      "nation": "CZE",
+      "points": 120
+     },
+     {
+      "rank": 6,
+      "name": "BERGHUIS Floortje",
+      "nation": "NED",
+      "points": 40
+     },
+     {
+      "rank": 6,
+      "name": "GRONYCHOVA Neli",
+      "nation": "CZE",
+      "points": 80
+     },
+     {
+      "rank": 7,
+      "name": "CHEN Claire",
+      "nation": "USA",
+      "points": 36
+     },
+     {
+      "rank": 7,
+      "name": "PETROVA Patricie",
+      "nation": "CZE",
+      "points": 72
+     },
+     {
+      "rank": 8,
+      "name": "DI ASCENZO Tea",
+      "nation": "SUI",
+      "points": 32
+     },
+     {
+      "rank": 9,
+      "name": "MICHLOVA Barbora",
+      "nation": "CZE",
+      "points": 29
+     },
+     {
+      "rank": 9,
+      "name": "BLANKESTIJN Lorraine",
+      "nation": "SUI",
+      "points": 50
+     },
+     {
+      "rank": 10,
+      "name": "KULHANKOVA Alzbeta",
+      "nation": "CZE",
+      "points": 26
+     },
+     {
+      "rank": 10,
+      "name": "SCHALLER Yanira",
+      "nation": "SUI",
+      "points": 45
+     }
+    ],
+    "jpn": []
+   },
+   "DM": {
+    "top": [],
+    "jpn": []
+   },
+   "MODM": {
+    "top": [],
+    "jpn": []
+   }
+  }
+ },
+ "notes": [],
+ "updated": "2026-11-28"
+}

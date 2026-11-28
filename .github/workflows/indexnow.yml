@@ -1,0 +1,22 @@
+name: IndexNow
+# 手元から main に push されたら、公開を待ってから「今日 lastmod が付いた面」（＝中身が変わった面）だけを IndexNow（Bing など）に送る
+# 毎朝の更新（daily.yml）は自分で送る（GITHUB_TOKEN の push はこの workflow を起こさない）
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for GitHub Pages deploy
+        run: sleep 120
+      - name: Submit changed URLs to IndexNow
+        run: |
+          HOST=xn--qck5e2a7d.com
+          KEY=a81b94e0e1c5289053723fdb06275934
+          TODAY=$(TZ=Asia/Tokyo date +%F)
+          URLS=$(curl -fsSL "https://$HOST/sitemap.xml" | python3 -c "import sys,re,json;x=sys.stdin.read();print(json.dumps([u for u,d in re.findall(r'<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>',x) if d=='$TODAY']))")
+          [ "$URLS" = "[]" ] && { echo "今日変わった面なし"; exit 0; }
+          BODY=$(python3 -c "import json,sys;print(json.dumps({'host':'$HOST','key':'$KEY','keyLocation':'https://$HOST/$KEY.txt','urlList':json.loads(sys.argv[1])}))" "$URLS")
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
