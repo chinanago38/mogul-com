@@ -5,31 +5,145 @@
    "raceid": "19477",
    "event": "62792",
    "date": "2026-12-12",
-   "time": "12:15",
+   "time": "10:45",
    "tz": "Europe/Helsinki",
    "kind": "MO",
    "gender": "W",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Ruka",
    "nation": "FIN",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "KAUF Jaelin",
+      "nation": "USA",
+      "score": "78.42"
+     },
+     {
+      "rank": 2,
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
+      "score": "78.30"
+     },
+     {
+      "rank": 3,
+      "name": "MACUGA Alli",
+      "nation": "USA",
+      "score": "74.59"
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
+      "score": "78.30"
+     },
+     {
+      "rank": 11,
+      "name": "KAJIWARA Hisako",
+      "nation": "JPN",
+      "score": "71.25"
+     },
+     {
+      "rank": 12,
+      "name": "FUJIKI Hina",
+      "nation": "JPN",
+      "score": "70.96"
+     },
+     {
+      "rank": 13,
+      "name": "TAGUCHI Yuma",
+      "nation": "JPN",
+      "score": "69.61"
+     },
+     {
+      "rank": 18,
+      "name": "NAKAO Haruka",
+      "nation": "JPN",
+      "score": "62.70"
+     }
+    ],
+    "n": 35
+   }
   },
   {
    "raceid": "19478",
    "event": "62792",
    "date": "2026-12-12",
-   "time": "17:45",
+   "time": "15:45",
    "tz": "Europe/Helsinki",
    "kind": "MO",
    "gender": "M",
-   "results": false,
+   "results": true,
    "cancelled": false,
    "place": "Ruka",
    "nation": "FIN",
    "cat": "WC",
-   "result": null
+   "result": {
+    "top": [
+     {
+      "rank": 1,
+      "name": "WOODS Cooper",
+      "nation": "AUS",
+      "score": ""
+     },
+     {
+      "rank": 2,
+      "name": "HARVEY Jackson",
+      "nation": "AUS",
+      "score": ""
+     },
+     {
+      "rank": 3,
+      "name": "CORDELL Sam",
+      "nation": "CAN",
+      "score": ""
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 8,
+      "name": "FUJIMURA Ikkei",
+      "nation": "JPN",
+      "score": ""
+     },
+     {
+      "rank": 16,
+      "name": "HIRAYAMA Shota",
+      "nation": "JPN",
+      "score": ""
+     },
+     {
+      "rank": 19,
+      "name": "HORISHIMA Ikuma",
+      "nation": "JPN",
+      "score": ""
+     },
+     {
+      "rank": 22,
+      "name": "OKADA Takuma",
+      "nation": "JPN",
+      "score": ""
+     },
+     {
+      "rank": 26,
+      "name": "KAWAOKA Shima",
+      "nation": "JPN",
+      "score": ""
+     },
+     {
+      "rank": 27,
+      "name": "SHIMAKAWA Takuya",
+      "nation": "JPN",
+      "score": ""
+     }
+    ],
+    "n": 54
+   }
   },
   {
    "raceid": "19491",
@@ -548,131 +662,209 @@
     "top": [
      {
       "rank": 1,
-      "name": "FEKLISTOVA Yuliya",
-      "nation": "KAZ",
+      "name": "KAUF Jaelin",
+      "nation": "USA",
       "points": 100
      },
      {
-      "rank": 1,
-      "name": "BOIARSKA Yelyzaveta",
-      "nation": "UKR",
-      "points": 260
-     },
-     {
       "rank": 2,
-      "name": "KOTTKE Joanna",
-      "nation": "GER",
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
       "points": 80
      },
      {
-      "rank": 2,
-      "name": "MERKOVA Adela",
-      "nation": "CZE",
-      "points": 200
-     },
-     {
       "rank": 3,
-      "name": "MOKINA Yuliya",
-      "nation": "KAZ",
+      "name": "MACUGA Alli",
+      "nation": "USA",
       "points": 60
      },
      {
-      "rank": 3,
-      "name": "LOZANO Hilaria",
-      "nation": "SUI",
-      "points": 175
-     },
-     {
       "rank": 4,
-      "name": "MAYTIN Hilde",
-      "nation": "USA",
+      "name": "LAFFONT Perrine",
+      "nation": "FRA",
       "points": 50
      },
      {
-      "rank": 4,
-      "name": "SHAIDA Zlata",
-      "nation": "UKR",
-      "points": 155
-     },
-     {
       "rank": 5,
-      "name": "TIMPONE Francesca Elisabeth",
-      "nation": "ITA",
+      "name": "GORODKO Anastassiya",
+      "nation": "KAZ",
       "points": 45
      },
      {
-      "rank": 5,
-      "name": "MERKOVA Vendula",
-      "nation": "CZE",
-      "points": 120
-     },
-     {
       "rank": 6,
-      "name": "BERGHUIS Floortje",
-      "nation": "NED",
+      "name": "DUAUX Marie",
+      "nation": "FRA",
       "points": 40
      },
      {
-      "rank": 6,
-      "name": "GRONYCHOVA Neli",
-      "nation": "CZE",
-      "points": 80
-     },
-     {
       "rank": 7,
-      "name": "CHEN Claire",
+      "name": "JOHNSON Tess",
       "nation": "USA",
       "points": 36
      },
      {
-      "rank": 7,
-      "name": "PETROVA Patricie",
-      "nation": "CZE",
-      "points": 72
-     },
-     {
       "rank": 8,
-      "name": "DI ASCENZO Tea",
-      "nation": "SUI",
+      "name": "HOGG Kasey",
+      "nation": "USA",
       "points": 32
      },
      {
       "rank": 9,
-      "name": "MICHLOVA Barbora",
-      "nation": "CZE",
+      "name": "WILSON Charlotte",
+      "nation": "AUS",
       "points": 29
      },
      {
-      "rank": 9,
-      "name": "BLANKESTIJN Lorraine",
-      "nation": "SUI",
-      "points": 50
-     },
-     {
       "rank": 10,
-      "name": "KULHANKOVA Alzbeta",
-      "nation": "CZE",
+      "name": "CLEGG Sina",
+      "nation": "CAN",
       "points": 26
-     },
-     {
-      "rank": 10,
-      "name": "SCHALLER Yanira",
-      "nation": "SUI",
-      "points": 45
      }
     ],
-    "jpn": []
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
+      "points": 80
+     },
+     {
+      "rank": 11,
+      "name": "KAJIWARA Hisako",
+      "nation": "JPN",
+      "points": 24
+     },
+     {
+      "rank": 12,
+      "name": "FUJIKI Hina",
+      "nation": "JPN",
+      "points": 22
+     },
+     {
+      "rank": 13,
+      "name": "TAGUCHI Yuma",
+      "nation": "JPN",
+      "points": 20
+     },
+     {
+      "rank": 18,
+      "name": "NAKAO Haruka",
+      "nation": "JPN",
+      "points": 15
+     }
+    ]
    },
    "DM": {
     "top": [],
     "jpn": []
    },
    "MODM": {
-    "top": [],
-    "jpn": []
+    "top": [
+     {
+      "rank": 1,
+      "name": "KAUF Jaelin",
+      "nation": "USA",
+      "points": 100
+     },
+     {
+      "rank": 2,
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
+      "points": 80
+     },
+     {
+      "rank": 3,
+      "name": "MACUGA Alli",
+      "nation": "USA",
+      "points": 60
+     },
+     {
+      "rank": 4,
+      "name": "LAFFONT Perrine",
+      "nation": "FRA",
+      "points": 50
+     },
+     {
+      "rank": 5,
+      "name": "GORODKO Anastassiya",
+      "nation": "KAZ",
+      "points": 45
+     },
+     {
+      "rank": 6,
+      "name": "DUAUX Marie",
+      "nation": "FRA",
+      "points": 40
+     },
+     {
+      "rank": 7,
+      "name": "JOHNSON Tess",
+      "nation": "USA",
+      "points": 36
+     },
+     {
+      "rank": 8,
+      "name": "HOGG Kasey",
+      "nation": "USA",
+      "points": 32
+     },
+     {
+      "rank": 9,
+      "name": "WILSON Charlotte",
+      "nation": "AUS",
+      "points": 29
+     },
+     {
+      "rank": 10,
+      "name": "CLEGG Sina",
+      "nation": "CAN",
+      "points": 26
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 2,
+      "name": "YANAGIMOTO Rino",
+      "nation": "JPN",
+      "points": 80
+     },
+     {
+      "rank": 11,
+      "name": "KAJIWARA Hisako",
+      "nation": "JPN",
+      "points": 24
+     },
+     {
+      "rank": 12,
+      "name": "FUJIKI Hina",
+      "nation": "JPN",
+      "points": 22
+     },
+     {
+      "rank": 13,
+      "name": "TAGUCHI Yuma",
+      "nation": "JPN",
+      "points": 20
+     },
+     {
+      "rank": 18,
+      "name": "NAKAO Haruka",
+      "nation": "JPN",
+      "points": 15
+     }
+    ]
    }
   }
  },
- "notes": [],
- "updated": "2026-11-28"
+ "notes": [
+  {
+   "date": "2026-12-12",
+   "text": "2026年12月12日（土）のルカ（女子モーグル）の結果を載せました。"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "2026年12月12日（土）のルカ（男子モーグル）の結果を載せました。"
+  }
+ ],
+ "updated": "2026-12-12"
 }
