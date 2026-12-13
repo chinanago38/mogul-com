@@ -87,21 +87,21 @@
     "top": [
      {
       "rank": 1,
-      "name": "WOODS Cooper",
-      "nation": "AUS",
-      "score": ""
+      "name": "GRAVENFORS Filip",
+      "nation": "SWE",
+      "score": "83.51"
      },
      {
       "rank": 2,
-      "name": "HARVEY Jackson",
-      "nation": "AUS",
-      "score": ""
+      "name": "CAVET Benjamin",
+      "nation": "FRA",
+      "score": "80.67"
      },
      {
       "rank": 3,
-      "name": "CORDELL Sam",
+      "name": "VIEL Julien",
       "nation": "CAN",
-      "score": ""
+      "score": "79.99"
      }
     ],
     "jpn": [
@@ -109,37 +109,37 @@
       "rank": 8,
       "name": "FUJIMURA Ikkei",
       "nation": "JPN",
-      "score": ""
+      "score": "79.53"
      },
      {
-      "rank": 16,
-      "name": "HIRAYAMA Shota",
-      "nation": "JPN",
-      "score": ""
-     },
-     {
-      "rank": 19,
+      "rank": 12,
       "name": "HORISHIMA Ikuma",
       "nation": "JPN",
-      "score": ""
+      "score": "77.57"
      },
      {
-      "rank": 22,
+      "rank": 13,
       "name": "OKADA Takuma",
       "nation": "JPN",
-      "score": ""
+      "score": "76.30"
      },
      {
-      "rank": 26,
+      "rank": 23,
       "name": "KAWAOKA Shima",
       "nation": "JPN",
-      "score": ""
+      "score": "72.26"
      },
      {
-      "rank": 27,
+      "rank": 34,
+      "name": "HIRAYAMA Shota",
+      "nation": "JPN",
+      "score": "67.70"
+     },
+     {
+      "rank": 38,
       "name": "SHIMAKAWA Takuya",
       "nation": "JPN",
-      "score": ""
+      "score": "67.29"
      }
     ],
     "n": 54
@@ -527,134 +527,185 @@
     "top": [
      {
       "rank": 1,
-      "name": "DEGTYARYOV Alexey",
-      "nation": "KAZ",
+      "name": "GRAVENFORS Filip",
+      "nation": "SWE",
       "points": 100
      },
      {
-      "rank": 1,
-      "name": "TARHONSKYI Mykyta",
-      "nation": "UKR",
-      "points": 225
-     },
-     {
       "rank": 2,
-      "name": "RUEGGEBERG Kai",
-      "nation": "GER",
+      "name": "CAVET Benjamin",
+      "nation": "FRA",
       "points": 80
      },
      {
-      "rank": 2,
-      "name": "WERNLI Lino",
-      "nation": "SUI",
-      "points": 210
-     },
-     {
       "rank": 3,
-      "name": "SIMMONS Judah",
-      "nation": "USA",
+      "name": "VIEL Julien",
+      "nation": "CAN",
       "points": 60
      },
      {
-      "rank": 3,
-      "name": "LABER Andrin",
-      "nation": "SUI",
-      "points": 200
-     },
-     {
       "rank": 4,
-      "name": "TRUJILLO MESSNER Remy Carlos",
-      "nation": "ESP",
+      "name": "MICHEL Asher",
+      "nation": "USA",
       "points": 50
      },
      {
-      "rank": 4,
-      "name": "KROUPA Simon",
-      "nation": "CZE",
-      "points": 160
-     },
-     {
       "rank": 5,
-      "name": "BUCKLEY Deacon",
-      "nation": "USA",
+      "name": "VIERELA Severi",
+      "nation": "FIN",
       "points": 45
      },
      {
-      "rank": 5,
-      "name": "ERB Neville",
-      "nation": "SUI",
-      "points": 150
-     },
-     {
       "rank": 6,
-      "name": "KOROTKOV Daniil",
-      "nation": "KAZ",
+      "name": "PENTTALA Olli",
+      "nation": "FIN",
       "points": 40
      },
      {
-      "rank": 6,
-      "name": "SYNIUK Roman",
-      "nation": "UKR",
-      "points": 114
-     },
-     {
       "rank": 7,
-      "name": "IBRAGIMOV Ilnar",
-      "nation": "KAZ",
+      "name": "WOODS Cooper",
+      "nation": "AUS",
       "points": 36
      },
      {
-      "rank": 7,
-      "name": "GUT Moritz",
-      "nation": "SUI",
-      "points": 93
-     },
-     {
       "rank": 8,
-      "name": "REGBER Benedikt",
-      "nation": "GER",
+      "name": "FUJIMURA Ikkei",
+      "nation": "JPN",
       "points": 32
      },
      {
-      "rank": 8,
-      "name": "DRESSLER Jakub",
-      "nation": "CZE",
-      "points": 90
-     },
-     {
       "rank": 9,
-      "name": "TRUJILLO MESSNER Oscar Manuel",
-      "nation": "ESP",
+      "name": "GRAHAM Matt",
+      "nation": "AUS",
       "points": 29
      },
      {
-      "rank": 9,
-      "name": "HUTMACHER Sven",
-      "nation": "SUI",
-      "points": 86
-     },
-     {
       "rank": 10,
-      "name": "RUEGGEBERG Jake",
-      "nation": "GER",
+      "name": "HOLMGREN Emil",
+      "nation": "SWE",
       "points": 26
-     },
-     {
-      "rank": 10,
-      "name": "HORHULA-KOVALENKO Vensan",
-      "nation": "UKR",
-      "points": 72
      }
     ],
-    "jpn": []
+    "jpn": [
+     {
+      "rank": 8,
+      "name": "FUJIMURA Ikkei",
+      "nation": "JPN",
+      "points": 32
+     },
+     {
+      "rank": 12,
+      "name": "HORISHIMA Ikuma",
+      "nation": "JPN",
+      "points": 22
+     },
+     {
+      "rank": 13,
+      "name": "OKADA Takuma",
+      "nation": "JPN",
+      "points": 20
+     },
+     {
+      "rank": 23,
+      "name": "KAWAOKA Shima",
+      "nation": "JPN",
+      "points": 10
+     }
+    ]
    },
    "DM": {
     "top": [],
     "jpn": []
    },
    "MODM": {
-    "top": [],
-    "jpn": []
+    "top": [
+     {
+      "rank": 1,
+      "name": "GRAVENFORS Filip",
+      "nation": "SWE",
+      "points": 100
+     },
+     {
+      "rank": 2,
+      "name": "CAVET Benjamin",
+      "nation": "FRA",
+      "points": 80
+     },
+     {
+      "rank": 3,
+      "name": "VIEL Julien",
+      "nation": "CAN",
+      "points": 60
+     },
+     {
+      "rank": 4,
+      "name": "MICHEL Asher",
+      "nation": "USA",
+      "points": 50
+     },
+     {
+      "rank": 5,
+      "name": "VIERELA Severi",
+      "nation": "FIN",
+      "points": 45
+     },
+     {
+      "rank": 6,
+      "name": "PENTTALA Olli",
+      "nation": "FIN",
+      "points": 40
+     },
+     {
+      "rank": 7,
+      "name": "WOODS Cooper",
+      "nation": "AUS",
+      "points": 36
+     },
+     {
+      "rank": 8,
+      "name": "FUJIMURA Ikkei",
+      "nation": "JPN",
+      "points": 32
+     },
+     {
+      "rank": 9,
+      "name": "GRAHAM Matt",
+      "nation": "AUS",
+      "points": 29
+     },
+     {
+      "rank": 10,
+      "name": "HOLMGREN Emil",
+      "nation": "SWE",
+      "points": 26
+     }
+    ],
+    "jpn": [
+     {
+      "rank": 8,
+      "name": "FUJIMURA Ikkei",
+      "nation": "JPN",
+      "points": 32
+     },
+     {
+      "rank": 12,
+      "name": "HORISHIMA Ikuma",
+      "nation": "JPN",
+      "points": 22
+     },
+     {
+      "rank": 13,
+      "name": "OKADA Takuma",
+      "nation": "JPN",
+      "points": 20
+     },
+     {
+      "rank": 23,
+      "name": "KAWAOKA Shima",
+      "nation": "JPN",
+      "points": 10
+     }
+    ]
    }
   },
   "W": {
@@ -866,5 +917,5 @@
    "text": "2026年12月12日（土）のルカ（男子モーグル）の結果を載せました。"
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
